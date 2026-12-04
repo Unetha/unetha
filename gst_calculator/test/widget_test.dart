@@ -42,6 +42,9 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('₹0.00'), findsOneWidget);
-    expect(find.text('18%'), findsOneWidget);
+    expect(
+      tester.widget<TextField>(find.byKey(const Key('gstRateField'))).controller!.text,
+      '18',
+    );
   });
 }
