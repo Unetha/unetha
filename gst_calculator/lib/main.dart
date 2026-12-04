@@ -167,7 +167,10 @@ class _GstCalculatorPageState extends State<GstCalculatorPage> {
                             textInputAction: TextInputAction.next,
                             inputFormatters: [
                               TextInputFormatter.withFunction((oldValue, newValue) {
-                                final valid = RegExp(r'^\d*\.?\d{0,2}
+                                final valid = RegExp(r'^\d*\.?\d{0,3}$')
+                                    .hasMatch(newValue.text);
+                                return valid ? newValue : oldValue;
+                              }),
                             ],
                             style: const TextStyle(
                               color: Color(0xFF17243A),
