@@ -25,11 +25,14 @@ jobs:
       - name: Set up Flutter
         uses: subosito/flutter-action@v2
         with:
-          channel: stable
+          flutter-version: '3.50.1'
           cache: true
 
       - name: Generate Android wrapper files
-        run: flutter create --platforms=android .
+        run: |
+          flutter create --platforms=android .
+          rm -f android/settings.gradle.kts android/build.gradle.kts android/app/build.gradle.kts
+          rm -f android/app/src/main/kotlin/com/example/liquid_glass_personal/MainActivity.kt
 
       - name: Install dependencies
         run: flutter pub get
