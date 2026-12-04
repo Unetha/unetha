@@ -1,0 +1,9 @@
+Validation performed before cloud build:
+- Checked project file structure and required Flutter source/test files.
+- Parsed pubspec.yaml successfully with Python YAML parser.
+- Checked AndroidManifest.xml and styles.xml as well-formed XML.
+- Checked Gradle files and Kotlin activity are present.
+
+The GitHub Actions workflow runs flutter test and builds the release APK on a GitHub-hosted runner. The actual test/build result is reported by the workflow run.
+
+This environment does not have Flutter or Dart installed, so local Flutter tests and Android compilation were not run here.
