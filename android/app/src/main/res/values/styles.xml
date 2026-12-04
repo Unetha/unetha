@@ -1,0 +1,7 @@
+<resources>
+    <style name="NormalTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#B7D9FF</item>
+        <item name="android:windowActionModeOverlay">true</item>
+    </style>
+</resources>
